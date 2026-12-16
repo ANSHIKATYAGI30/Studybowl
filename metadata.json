@@ -1,0 +1,6 @@
+{
+  "name": "Swiggy StudyBowl",
+  "description": "AI-powered student nutrition platform for affordable, macro-balanced custom bowls, weekly meal planning, and BowlBuddy nutrition guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
