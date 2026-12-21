@@ -61,9 +61,12 @@ Use code with caution.
 npm run dev
 Use code with caution.
 
-🗺️ Roadmap & Future Improvements
+**🗺️ Roadmap & Future Improvements**
 
 •  Core concept, student nutrition UX, and interactive prototype
+
 •  Live backend integration with real campus kitchen inventory
+
 •  Group ordering and split-bill support for hostel roommates
+
 •  Automated exam-week calendar sync for smart meal reminders
