@@ -31,13 +31,13 @@ The application is structured around four core functional modules designed to gu
 
 ### **🛠️ Tech Stack**
 
-• Frontend: [e.g., React / Next.js / Tailwind CSS]
+• Frontend: React 19, TypeScript, Tailwind CSS v4, Motion, Lucide Icons, Vite
 
-• Backend & Logic: [e.g., Node.js / Express / Python]
+• Backend: Node.js, Express, tsx
 
-• AI Integration: [e.g., Gemini API / OpenAI API for BowlBuddy AI]
+• Database: SQLite (better-sqlite3)
 
-• State & Data: [e.g., LocalStorage / MongoDB / PostgreSQL]
+• AI Integration: Google Gemini API (@google/genai)
 
 ### **🚀 Getting Started**
 
