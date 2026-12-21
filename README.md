@@ -1,13 +1,13 @@
-**🥗 StudyBowl**
+# **🥗 StudyBowl**
 
 Eat better. Spend smarter. Study stronger. — Balanced, budget-friendly grain bowls built around campus schedules and exam weeks.
 
-**💡 Overview & Motivation**
+### **💡 Overview & Motivation**
 
 College students—especially during exam weeks—often struggle to balance tight budgets, busy class schedules, and proper nutrition. Existing food delivery options either compromise on nutritional transparency or stretch student allowances too thin.
 StudyBowl was conceptualized to bridge this gap: a campus-focused meal platform (designed with a Swiggy-style ordering flow) that delivers transparent protein, iron, and fiber estimates under ₹115, complete with hostel-gate delivery slots and automated weekly meal planning.
 
-**✨ Key Features**
+### **✨ Key Features**
 
 • Budget & Nutrition Matcher: Filter curated bowls by maximum budget (starting at ₹94), dietary preference (e.g., 100% Vegetarian), and nutrition goals (protein-rich, iron-boost, or comfort meals).
 
@@ -19,7 +19,7 @@ StudyBowl was conceptualized to bridge this gap: a campus-focused meal platform 
 
 • Campus-Specific Checkout: Streamlined ordering tailored for students with hostel/library drop-point selection, time-slot scheduling, and Swiggy StudyPay UPI integration.
 
-**🏗️ System Architecture & User Flow**
+### **🏗️ System Architecture & User Flow**
 
 The application is structured around four core functional modules designed to guide students from discovery to recurring habit formation:
 
@@ -29,7 +29,7 @@ The application is structured around four core functional modules designed to gu
 
 3. Context-Aware AI Layer: Reads the user's active custom bowl ingredients and price total to recommend targeted nutritional improvements without exceeding budget limits.
 
-**🛠️ Tech Stack**
+### **🛠️ Tech Stack**
 
 • Frontend: [e.g., React / Next.js / Tailwind CSS]
 
@@ -39,7 +39,7 @@ The application is structured around four core functional modules designed to gu
 
 • State & Data: [e.g., LocalStorage / MongoDB / PostgreSQL]
 
-**🚀 Getting Started**
+### **🚀 Getting Started**
 
 Prerequisites
 
@@ -61,7 +61,7 @@ Use code with caution.
 npm run dev
 Use code with caution.
 
-**🗺️ Roadmap & Future Improvements**
+### **🗺️ Roadmap & Future Improvements**
 
 •  Core concept, student nutrition UX, and interactive prototype
 
