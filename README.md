@@ -41,25 +41,34 @@ The application is structured around four core functional modules designed to gu
 
 ### **🚀 Getting Started**
 
+
 Prerequisites
 
-• [e.g., Node.js v18+ and npm]
+• Node.js (v18 or higher) and npm
+• A Google Gemini API Key (for BowlBuddy AI)
 
 Installation & Local Setup
-
-1. Clone the repository:bash
+1. Clone the repository:
+bash
 git clone https://github.com/[username]/[repo-name].git
 cd [repo-name]
-Use code with caution.
+
 2. Install dependencies:bash
 npm install
-Use code with caution.
-3. Configure environment variables (if applicable for BowlBuddy AI):bash
-cp .env.example .env
-Use code with caution.
+
+3. Set up environment variables:
+Create a .env file in the root directory and add your Gemini API key:env
+GEMINI_API_KEY=your_api_key_here
+
 4. Start the development server:bash
 npm run dev
-Use code with caution.
+
+
+Available Scripts
+
+• npm run dev — Runs the full-stack development server via tsx server.ts
+• npm run build — Builds the production frontend bundle using Vite
+• npm run lint — Runs TypeScript type checking (tsc --noEmit)
 
 ### **🗺️ Roadmap & Future Improvements**
 
